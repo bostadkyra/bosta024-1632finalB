@@ -74,6 +74,7 @@ public class Solver{
             if (ops[i-1] != ' '){
                 sb.append(ops[i - 1]);
             }
+            sb.append(d[i]);
         }
         return sb.append('=').toString(); //.toString converts StringBuilder to String
     }
